@@ -1,6 +1,6 @@
-Aquí encontrarás los Scripts necesarios para trabajar en el módulo 1 de nuestro curso
+# Aquí encontrarás los Scripts necesarios para trabajar en el módulo 1 de nuestro curso
 
-# Script para cambiar el material de una parte
+## Script para cambiar el material de una parte
 
 `function button1()
     game.Workspace.Button1.Material = Enum.Material.Neon
