@@ -15,6 +15,20 @@ Descarga la presentación de la lección en formato PDF [HACIENDO CLIC AQUÍ](ht
 ***
 
 ## Lección 2 - Primeros pasos en la creación de mi Videojuego en 3D
+👉 **Sobre la lección:** Los estudiantes aprenderán la diferencia entre los videojuegos 2D y 3D, aprenderán sobre los sistemas de coordenadas y darán inicio a la creación de su primer videojuego de del género de plataformas.
+
+🎯 **Resultados de la lección:** Al finalizar la lección cada estudiante podrá:
+* Identificar la posición de los elementos de su videjuego con las coordenadas.
+* Conocerán a profundidad las caracteristicas de losvidejuegos de plataforma.
+* Podrán crear plataformas flotantes en sus videojuegos.
+
+
+***
+Descarga la presentación de la lección en formato PDF
+
+***
+
+## Lección 3 - Mejorando nuestro juego de plataforma - Parte 1
 
 
 
