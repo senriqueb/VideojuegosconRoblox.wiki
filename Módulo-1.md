@@ -9,7 +9,7 @@
 
 ***
 
-Descarga la presentación de la lección en formato PDF [HACIENDO CLIC AQUÍ](https://docs.google.com/presentation/d/1f77IoZWJUR25_HdoRuoFyw9eksVgfMI4/edit?usp=sharing&ouid=100683193504385380042&rtpof=true&sd=true)
+📥 Descarga la presentación de la lección en formato PDF [HACIENDO CLIC AQUÍ](https://docs.google.com/presentation/d/1f77IoZWJUR25_HdoRuoFyw9eksVgfMI4/edit?usp=sharing&ouid=100683193504385380042&rtpof=true&sd=true)
 
 
 ***
@@ -24,7 +24,7 @@ Descarga la presentación de la lección en formato PDF [HACIENDO CLIC AQUÍ](ht
 
 
 ***
-Descarga la presentación de la lección en formato PDF
+📥 Descarga la presentación de la lección en formato PDF
 
 ***
 
@@ -34,3 +34,4 @@ Descarga la presentación de la lección en formato PDF
 
 
 
+📥
