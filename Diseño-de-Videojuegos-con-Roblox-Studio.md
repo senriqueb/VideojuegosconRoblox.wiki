@@ -1,3 +1,0 @@
-📝 Este repositorio ha sido creado para que tengas acceso a todo el material necesario para el curso de Diseño y Creación de Videojuegos con Roblox, encontrarás desde las presentaciones de cada lección para que puedas recordar el avance en el aula, tendrás los Scripts necesarios para la configuración de las funciones en tus videojuegos y además tendrás diferentes actualizaciones que serán incluidas por el docente.
-
-##  🔥 ¡Comencemos! 🔥
