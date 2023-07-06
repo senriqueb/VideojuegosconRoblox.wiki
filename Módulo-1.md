@@ -29,9 +29,33 @@
 ***
 
 ## Lección 3 - Mejorando nuestro juego de plataforma - Parte 1
+👉 **Sobre la lección:**
 
+🎯 **Resultados de la lección:**
 
-
-
-
+***
 📥
+
+***
+
+## Lección 4 - Mejorando nuestro juego de plataforma - Parte 2
+👉 **Sobre la lección:**
+
+🎯 **Resultados de la lección:**
+***
+📥
+
+***
+
+## Lección 5 - Scripts
+👉 **Sobre la lección:**
+
+🎯 **Resultados de la lección:**
+
+Script para cambiar el material de una parte:
+
+
+***
+📥
+
+***
