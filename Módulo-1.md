@@ -52,10 +52,29 @@
 
 🎯 **Resultados de la lección:**
 
-Script para cambiar el material de una parte:
+***
+
+**Listado de scripts:**
+
+🟩   Script para cambiar el material de una parte:
+
+<pre><code>function button1()
+    game.Workspace.Button1.Material = Enum.Material.Neon
+end
+game.Workspace.Button1.Touched:Connect(button1)</code></pre>
+
+🟩   Script para cambiar el color de una parte:
+<pre><code>game.Workspace.Button1.BrickColor = BrickColor.new('Lime green')</code></pre>
+
+
+***
+
+
+
+
 
 
 ***
 📥
 
-***
+***2️⃣🟩
